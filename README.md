@@ -202,6 +202,9 @@ jupyter notebook
 
 Open `Hotstar_Viewer_Engagement_EDA.ipynb` and run the notebook cells.
 
+👩‍💻 Author
+
+Neetu Goyal
 
 Aspiring Data Scientist | Python | Data Analytics | Exploratory Data Analysis
 
